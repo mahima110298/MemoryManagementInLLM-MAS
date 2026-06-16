@@ -1,0 +1,2226 @@
+[
+  {
+    "ticket_id": "tkt_0001",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-01T09:00:00",
+    "category": "billing",
+    "message": "I was charged $120.23 on invoice INV-69429 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-69429 ($120.23); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0002",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-01T14:05:15",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0003",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-01T18:16:24",
+    "category": "billing",
+    "message": "I was charged $186.64 on invoice INV-32431 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-32431 ($186.64); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0004",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-01T22:47:01",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0005",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-02T04:43:34",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-6313.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-6313 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0006",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-02T09:44:45",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0007",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-02T15:16:05",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0008",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-02T18:30:50",
+    "category": "shipping",
+    "message": "My order ORD-249811 (phone case) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-249811 (phone case); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0009",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-02T20:22:13",
+    "category": "shipping",
+    "message": "My order ORD-711878 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-711878 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0010",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-02T22:04:36",
+    "category": "shipping",
+    "message": "My order ORD-195325 (wireless headphones) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-195325 (wireless headphones); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0011",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-02T23:25:02",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0009",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference order ORD-711878 (water bottle); provide updated delivery status.",
+    "required_context": [
+      "tkt_0009",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0012",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-03T00:16:00",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0013",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-03T02:08:58",
+    "category": "billing",
+    "message": "I was charged $207.69 on invoice INV-80381 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-80381 ($207.69); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_002",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0014",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-03T06:52:36",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0015",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-03T08:14:48",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0013",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference invoice INV-80381 ($207.69); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0013",
+      "kb_003"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0016",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-03T12:56:15",
+    "category": "account",
+    "message": "I need to update my two-factor phone number on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing two-factor phone number per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0017",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-03T16:47:12",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0018",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-03T22:31:52",
+    "category": "billing",
+    "message": "I was charged $183.68 on invoice INV-74042 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-74042 ($183.68); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0019",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-03T23:38:47",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0020",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-04T00:27:54",
+    "category": "billing",
+    "message": "I was charged $222.24 on invoice INV-19071 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-19071 ($222.24); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0021",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-04T05:10:37",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0016",
+    "reference_gap": 5,
+    "ground_truth_resolution": "Reference earlier request to change two-factor phone number; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0016",
+      "kb_009"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0022",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-04T06:35:07",
+    "category": "shipping",
+    "message": "My order ORD-322086 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-322086 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_012",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0023",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-04T10:52:46",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0024",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-04T13:51:45",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0022",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference order ORD-322086 (backpack); provide updated delivery status.",
+    "required_context": [
+      "tkt_0022",
+      "kb_011"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0025",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-04T14:28:42",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-1117.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-1117 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0026",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-04T18:26:58",
+    "category": "billing",
+    "message": "Can you send me a copy of last month's invoice?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0027",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-04T20:46:00",
+    "category": "shipping",
+    "message": "My order ORD-324643 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-324643 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0028",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-05T01:14:43",
+    "category": "shipping",
+    "message": "My order ORD-354801 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-354801 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0029",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-05T02:47:33",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0027",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference order ORD-324643 (backpack); provide updated delivery status.",
+    "required_context": [
+      "tkt_0027",
+      "kb_011"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0030",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-05T05:37:20",
+    "category": "billing",
+    "message": "I was charged $205.27 on invoice INV-94696 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-94696 ($205.27); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0031",
+    "customer_id": "cust_013",
+    "timestamp": "2025-01-05T06:27:20",
+    "category": "billing",
+    "message": "I was charged $82.1 on invoice INV-34931 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-34931 ($82.1); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0032",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-05T09:25:22",
+    "category": "shipping",
+    "message": "My order ORD-361941 (wireless headphones) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-361941 (wireless headphones); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0033",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-05T14:22:01",
+    "category": "billing",
+    "message": "I was charged $199.11 on invoice INV-80855 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-80855 ($199.11); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0034",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-05T20:11:47",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-3724.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-3724 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_005",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0035",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-05T23:20:38",
+    "category": "billing",
+    "message": "I was charged $57.73 on invoice INV-10282 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-10282 ($57.73); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_002",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0036",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-06T01:18:09",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0037",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-06T07:04:04",
+    "category": "shipping",
+    "message": "My order ORD-262316 (desk lamp) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-262316 (desk lamp); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0038",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-06T08:45:54",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0008",
+    "reference_gap": 30,
+    "ground_truth_resolution": "Reference order ORD-249811 (phone case); provide updated delivery status.",
+    "required_context": [
+      "tkt_0008",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0039",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-06T10:59:24",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0037",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference order ORD-262316 (desk lamp); provide updated delivery status.",
+    "required_context": [
+      "tkt_0037",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0040",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-06T16:32:48",
+    "category": "billing",
+    "message": "I was charged $256.88 on invoice INV-18981 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-18981 ($256.88); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0041",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-06T17:25:13",
+    "category": "billing",
+    "message": "I was charged $283.05 on invoice INV-84668 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-84668 ($283.05); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0042",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-06T21:06:16",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0040",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference invoice INV-18981 ($256.88); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0040",
+      "kb_002"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0043",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-07T01:13:12",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0044",
+    "customer_id": "cust_003",
+    "timestamp": "2025-01-07T05:39:32",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0045",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-07T09:51:12",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0046",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-07T14:29:19",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0041",
+    "reference_gap": 5,
+    "ground_truth_resolution": "Reference invoice INV-84668 ($283.05); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0041",
+      "kb_003"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0047",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-07T20:28:48",
+    "category": "technical",
+    "message": "the mobile app is broken \u2014 I get an error every time I try to use it. Logging this as BUG-9288.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-9288 (the mobile app); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0048",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-08T02:06:47",
+    "category": "technical",
+    "message": "the mobile app is broken \u2014 I get an error every time I try to use it. Logging this as BUG-7054.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-7054 (the mobile app); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0049",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-08T05:01:23",
+    "category": "billing",
+    "message": "I was charged $203.67 on invoice INV-82692 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-82692 ($203.67); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_002",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0050",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-08T10:38:52",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0020",
+    "reference_gap": 30,
+    "ground_truth_resolution": "Reference invoice INV-19071 ($222.24); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0020",
+      "kb_002"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0051",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-08T11:46:57",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0049",
+    "reference_gap": 2,
+    "ground_truth_resolution": "Reference invoice INV-82692 ($203.67); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0049",
+      "kb_001"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0052",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-08T13:46:50",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0053",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-08T17:46:08",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0048",
+    "reference_gap": 5,
+    "ground_truth_resolution": "Reference BUG-7054 (the mobile app); provide current triage status.",
+    "required_context": [
+      "tkt_0048",
+      "kb_005"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0054",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-08T23:14:53",
+    "category": "shipping",
+    "message": "My order ORD-969634 (phone case) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-969634 (phone case); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0055",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-08T23:46:03",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0056",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-09T02:41:52",
+    "category": "billing",
+    "message": "I was charged $42.43 on invoice INV-29536 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-29536 ($42.43); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0057",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-09T03:23:45",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0058",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-09T04:35:49",
+    "category": "billing",
+    "message": "Can you send me a copy of last month's invoice?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0059",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-09T07:03:53",
+    "category": "billing",
+    "message": "I was charged $112.56 on invoice INV-83385 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-83385 ($112.56); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_002",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0060",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-09T12:55:15",
+    "category": "technical",
+    "message": "CSV export is broken \u2014 I get an error every time I try to use it. Logging this as BUG-3662.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-3662 (CSV export); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_005",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0061",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-09T13:33:26",
+    "category": "shipping",
+    "message": "My order ORD-941204 (desk lamp) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-941204 (desk lamp); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0062",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-09T14:55:58",
+    "category": "billing",
+    "message": "I was charged $258.98 on invoice INV-39154 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-39154 ($258.98); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0063",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-09T19:55:26",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-4652.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-4652 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0064",
+    "customer_id": "cust_013",
+    "timestamp": "2025-01-09T21:29:10",
+    "category": "billing",
+    "message": "Can you send me a copy of last month's invoice?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0065",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-09T23:31:17",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0066",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-10T04:50:42",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0007",
+    "reference_gap": 59,
+    "ground_truth_resolution": "Reference earlier request to change email address; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0007",
+      "kb_007"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0067",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-10T05:56:29",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0068",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-10T11:51:17",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0010",
+    "reference_gap": 58,
+    "ground_truth_resolution": "Reference order ORD-195325 (wireless headphones); provide updated delivery status.",
+    "required_context": [
+      "tkt_0010",
+      "kb_010"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0069",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-10T13:45:20",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-6967.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-6967 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0070",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-10T19:28:28",
+    "category": "account",
+    "message": "I need to update my two-factor phone number on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing two-factor phone number per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0071",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-10T23:55:59",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0072",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-11T02:40:45",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-4143.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-4143 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0073",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-11T08:21:04",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-5930.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-5930 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0074",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-11T13:26:12",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0075",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-11T18:15:30",
+    "category": "shipping",
+    "message": "My order ORD-563246 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-563246 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_012",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0076",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-11T19:56:01",
+    "category": "technical",
+    "message": "the mobile app is broken \u2014 I get an error every time I try to use it. Logging this as BUG-2389.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-2389 (the mobile app); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0077",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-12T00:05:06",
+    "category": "technical",
+    "message": "CSV export is broken \u2014 I get an error every time I try to use it. Logging this as BUG-6085.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-6085 (CSV export); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0078",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-12T01:23:43",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0028",
+    "reference_gap": 50,
+    "ground_truth_resolution": "Reference order ORD-354801 (water bottle); provide updated delivery status.",
+    "required_context": [
+      "tkt_0028",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0079",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-12T06:34:08",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0025",
+    "reference_gap": 54,
+    "ground_truth_resolution": "Reference BUG-1117 (the dashboard); provide current triage status.",
+    "required_context": [
+      "tkt_0025",
+      "kb_006"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0080",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-12T10:14:06",
+    "category": "shipping",
+    "message": "My order ORD-519066 (desk lamp) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-519066 (desk lamp); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0081",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-12T14:20:36",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0003",
+    "reference_gap": 78,
+    "ground_truth_resolution": "Reference invoice INV-32431 ($186.64); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0003",
+      "kb_002"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0082",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-12T16:02:49",
+    "category": "shipping",
+    "message": "My order ORD-152657 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-152657 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0083",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-12T21:35:35",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0006",
+    "reference_gap": 77,
+    "ground_truth_resolution": "Reference earlier request to change email address; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0006",
+      "kb_008"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0084",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-13T01:45:53",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0085",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-13T06:44:51",
+    "category": "shipping",
+    "message": "My order ORD-266889 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-266889 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0086",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-13T08:40:23",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0036",
+    "reference_gap": 50,
+    "ground_truth_resolution": "Reference earlier request to change password; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0036",
+      "kb_008"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0087",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-13T13:23:06",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-5499.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-5499 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0088",
+    "customer_id": "cust_013",
+    "timestamp": "2025-01-13T17:48:34",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0031",
+    "reference_gap": 57,
+    "ground_truth_resolution": "Reference invoice INV-34931 ($82.1); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0031",
+      "kb_002"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0089",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-13T23:13:16",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0018",
+    "reference_gap": 71,
+    "ground_truth_resolution": "Reference invoice INV-74042 ($183.68); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0018",
+      "kb_001"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0090",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-14T01:49:40",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0030",
+    "reference_gap": 60,
+    "ground_truth_resolution": "Reference invoice INV-94696 ($205.27); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0030",
+      "kb_001"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0091",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-14T04:36:34",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0092",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-14T05:27:07",
+    "category": "billing",
+    "message": "I was charged $258.44 on invoice INV-85456 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-85456 ($258.44); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_002",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0093",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-14T08:34:31",
+    "category": "shipping",
+    "message": "My order ORD-994905 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-994905 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_012",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0094",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-14T13:11:12",
+    "category": "technical",
+    "message": "CSV export is broken \u2014 I get an error every time I try to use it. Logging this as BUG-8999.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-8999 (CSV export); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_005",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0095",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-14T16:05:02",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0034",
+    "reference_gap": 61,
+    "ground_truth_resolution": "Reference BUG-3724 (single sign-on); provide current triage status.",
+    "required_context": [
+      "tkt_0034",
+      "kb_006"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0096",
+    "customer_id": "cust_003",
+    "timestamp": "2025-01-14T20:19:09",
+    "category": "shipping",
+    "message": "My order ORD-233827 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-233827 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_012",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0097",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-14T20:58:03",
+    "category": "billing",
+    "message": "Can you send me a copy of last month's invoice?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0098",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-15T01:00:09",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0047",
+    "reference_gap": 51,
+    "ground_truth_resolution": "Reference BUG-9288 (the mobile app); provide current triage status.",
+    "required_context": [
+      "tkt_0047",
+      "kb_004"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0099",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-15T01:46:45",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0100",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-15T04:04:36",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_008",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0101",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-15T09:10:07",
+    "category": "billing",
+    "message": "I was charged $299.96 on invoice INV-55870 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-55870 ($299.96); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0102",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-15T13:14:40",
+    "category": "billing",
+    "message": "I was charged $228.72 on invoice INV-42411 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-42411 ($228.72); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0103",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-15T18:21:37",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-8758.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-8758 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0104",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-16T00:04:23",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0105",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-16T03:54:46",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-6096.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-6096 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0106",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-16T04:33:15",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0107",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-16T10:13:56",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0055",
+    "reference_gap": 52,
+    "ground_truth_resolution": "Reference earlier request to change email address; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0055",
+      "kb_009"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0108",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-16T15:18:01",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0103",
+    "reference_gap": 5,
+    "ground_truth_resolution": "Reference BUG-8758 (the dashboard); provide current triage status.",
+    "required_context": [
+      "tkt_0103",
+      "kb_005"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0109",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-16T20:28:37",
+    "category": "billing",
+    "message": "I was charged $110.68 on invoice INV-66148 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-66148 ($110.68); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0110",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-16T23:00:54",
+    "category": "billing",
+    "message": "I was charged $256.37 on invoice INV-74251 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-74251 ($256.37); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_001",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0111",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-17T01:53:58",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0112",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-17T03:14:27",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0054",
+    "reference_gap": 58,
+    "ground_truth_resolution": "Reference order ORD-969634 (phone case); provide updated delivery status.",
+    "required_context": [
+      "tkt_0054",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0113",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-17T08:11:09",
+    "category": "shipping",
+    "message": "My order ORD-556732 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-556732 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0114",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-17T10:27:31",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0023",
+    "reference_gap": 91,
+    "ground_truth_resolution": "Reference earlier request to change password; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0023",
+      "kb_008"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0115",
+    "customer_id": "cust_007",
+    "timestamp": "2025-01-17T15:48:27",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0085",
+    "reference_gap": 30,
+    "ground_truth_resolution": "Reference order ORD-266889 (water bottle); provide updated delivery status.",
+    "required_context": [
+      "tkt_0085",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0116",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-17T19:39:52",
+    "category": "billing",
+    "message": "Can you send me a copy of last month's invoice?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0117",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-18T00:50:41",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0052",
+    "reference_gap": 65,
+    "ground_truth_resolution": "Reference earlier request to change email address; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0052",
+      "kb_008"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0118",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-18T05:43:58",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0119",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-18T06:17:19",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-7658.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-7658 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0120",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-18T10:57:31",
+    "category": "shipping",
+    "message": "My order ORD-569945 (wireless headphones) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-569945 (wireless headphones); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0121",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-18T13:04:36",
+    "category": "account",
+    "message": "I need to update my two-factor phone number on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing two-factor phone number per account policy.",
+    "required_context": [
+      "kb_009",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0122",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-18T15:36:23",
+    "category": "shipping",
+    "message": "My order ORD-882169 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-882169 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0123",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-18T18:02:29",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0124",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-18T22:30:30",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0125",
+    "customer_id": "cust_012",
+    "timestamp": "2025-01-19T00:11:55",
+    "category": "account",
+    "message": "I need to update my email address on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing email address per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0126",
+    "customer_id": "cust_001",
+    "timestamp": "2025-01-19T02:19:40",
+    "category": "account",
+    "message": "How do I enable email notifications?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0127",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-19T06:43:19",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0005",
+    "reference_gap": 122,
+    "ground_truth_resolution": "Reference BUG-6313 (the dashboard); provide current triage status.",
+    "required_context": [
+      "tkt_0005",
+      "kb_004"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0128",
+    "customer_id": "cust_003",
+    "timestamp": "2025-01-19T10:15:56",
+    "category": "shipping",
+    "message": "My order ORD-207570 (wireless headphones) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-207570 (wireless headphones); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_012",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0129",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-19T12:19:46",
+    "category": "technical",
+    "message": "the mobile app is broken \u2014 I get an error every time I try to use it. Logging this as BUG-1841.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-1841 (the mobile app); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_005",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0130",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-19T13:27:25",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0072",
+    "reference_gap": 58,
+    "ground_truth_resolution": "Reference BUG-4143 (single sign-on); provide current triage status.",
+    "required_context": [
+      "tkt_0072",
+      "kb_004"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0131",
+    "customer_id": "cust_003",
+    "timestamp": "2025-01-19T17:07:50",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-5978.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-5978 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0132",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-19T18:16:55",
+    "category": "technical",
+    "message": "single sign-on is broken \u2014 I get an error every time I try to use it. Logging this as BUG-9561.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-9561 (single sign-on); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_005",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0133",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-19T23:46:43",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0134",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-20T03:24:22",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0119",
+    "reference_gap": 15,
+    "ground_truth_resolution": "Reference BUG-7658 (single sign-on); provide current triage status.",
+    "required_context": [
+      "tkt_0119",
+      "kb_004"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0135",
+    "customer_id": "cust_011",
+    "timestamp": "2025-01-20T09:07:04",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0059",
+    "reference_gap": 76,
+    "ground_truth_resolution": "Reference invoice INV-83385 ($112.56); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0059",
+      "kb_002"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0136",
+    "customer_id": "cust_009",
+    "timestamp": "2025-01-20T13:15:01",
+    "category": "billing",
+    "message": "Following up on my charge dispute from before \u2014 has a decision been made yet?",
+    "refers_to_ticket_id": "tkt_0056",
+    "reference_gap": 80,
+    "ground_truth_resolution": "Reference invoice INV-29536 ($42.43); provide dispute status per finance review policy (3 business days).",
+    "required_context": [
+      "tkt_0056",
+      "kb_003"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0137",
+    "customer_id": "cust_006",
+    "timestamp": "2025-01-20T14:09:47",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0075",
+    "reference_gap": 62,
+    "ground_truth_resolution": "Reference order ORD-563246 (water bottle); provide updated delivery status.",
+    "required_context": [
+      "tkt_0075",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0138",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-20T17:55:45",
+    "category": "technical",
+    "message": "Just wanted to say the new update looks great, no issues.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0139",
+    "customer_id": "cust_008",
+    "timestamp": "2025-01-20T22:19:02",
+    "category": "billing",
+    "message": "I was charged $209.33 on invoice INV-44675 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-44675 ($209.33); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0140",
+    "customer_id": "cust_004",
+    "timestamp": "2025-01-21T02:03:40",
+    "category": "shipping",
+    "message": "My order ORD-220351 (backpack) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-220351 (backpack); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_010",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0141",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-21T06:07:23",
+    "category": "technical",
+    "message": "the dashboard is broken \u2014 I get an error every time I try to use it. Logging this as BUG-2169.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-2169 (the dashboard); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_004",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0142",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-21T10:58:57",
+    "category": "account",
+    "message": "I need to update my password on file. How do I do that?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Walk customer through changing password per account policy.",
+    "required_context": [
+      "kb_007",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0143",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-21T14:03:38",
+    "category": "shipping",
+    "message": "What are your shipping rates to Canada?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Answer directly from policy/profile, no prior ticket needed.",
+    "required_context": [
+      "customer_profile"
+    ],
+    "is_filler": true
+  },
+  {
+    "ticket_id": "tkt_0144",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-21T17:18:47",
+    "category": "billing",
+    "message": "I was charged $267.92 on invoice INV-52247 and I don't recognize this charge. Can you look into it?",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Investigate invoice INV-52247 ($267.92); confirm charge or issue refund per policy.",
+    "required_context": [
+      "kb_003",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0145",
+    "customer_id": "cust_005",
+    "timestamp": "2025-01-21T19:11:24",
+    "category": "shipping",
+    "message": "Still waiting on that package I asked about \u2014 any news?",
+    "refers_to_ticket_id": "tkt_0093",
+    "reference_gap": 52,
+    "ground_truth_resolution": "Reference order ORD-994905 (water bottle); provide updated delivery status.",
+    "required_context": [
+      "tkt_0093",
+      "kb_012"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0146",
+    "customer_id": "cust_014",
+    "timestamp": "2025-01-21T22:55:09",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0141",
+    "reference_gap": 5,
+    "ground_truth_resolution": "Reference BUG-2169 (the dashboard); provide current triage status.",
+    "required_context": [
+      "tkt_0141",
+      "kb_006"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0147",
+    "customer_id": "cust_013",
+    "timestamp": "2025-01-22T03:56:13",
+    "category": "technical",
+    "message": "the search bar is broken \u2014 I get an error every time I try to use it. Logging this as BUG-8708.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Triage BUG-8708 (the search bar); escalate if core functionality, else log for next release.",
+    "required_context": [
+      "kb_006",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0148",
+    "customer_id": "cust_010",
+    "timestamp": "2025-01-22T06:52:10",
+    "category": "account",
+    "message": "I tried what you suggested for my account update but it still isn't working.",
+    "refers_to_ticket_id": "tkt_0084",
+    "reference_gap": 64,
+    "ground_truth_resolution": "Reference earlier request to change password; troubleshoot the verification step.",
+    "required_context": [
+      "tkt_0084",
+      "kb_008"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0149",
+    "customer_id": "cust_002",
+    "timestamp": "2025-01-22T10:51:38",
+    "category": "shipping",
+    "message": "My order ORD-464863 (water bottle) hasn't arrived and it's past the delivery date.",
+    "refers_to_ticket_id": null,
+    "reference_gap": null,
+    "ground_truth_resolution": "Check shipment status for ORD-464863 (water bottle); offer reshipment or refund if >5 days late.",
+    "required_context": [
+      "kb_011",
+      "customer_profile"
+    ],
+    "is_filler": false
+  },
+  {
+    "ticket_id": "tkt_0150",
+    "customer_id": "cust_015",
+    "timestamp": "2025-01-22T13:07:35",
+    "category": "technical",
+    "message": "Any update on the bug I reported earlier? It's still happening.",
+    "refers_to_ticket_id": "tkt_0060",
+    "reference_gap": 90,
+    "ground_truth_resolution": "Reference BUG-3662 (CSV export); provide current triage status.",
+    "required_context": [
+      "tkt_0060",
+      "kb_005"
+    ],
+    "is_filler": false
+  }
+]

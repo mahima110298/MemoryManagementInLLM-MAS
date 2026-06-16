@@ -1,0 +1,74 @@
+[
+  {
+    "doc_id": "kb_001",
+    "category": "billing",
+    "title": "Refund Policy",
+    "text": "Refunds are issued within 5-7 business days to the original payment method. Requests must be made within 30 days of the charge. Enterprise accounts get expedited refunds within 2 business days."
+  },
+  {
+    "doc_id": "kb_002",
+    "category": "billing",
+    "title": "Failed Payment Handling",
+    "text": "If a payment fails, the account enters a 7-day grace period before any downgrade. Customers can update their card via Settings > Billing."
+  },
+  {
+    "doc_id": "kb_003",
+    "category": "billing",
+    "title": "Invoice Disputes",
+    "text": "Disputed charges are reviewed by finance within 3 business days. Customers are not charged again for the disputed amount while under review."
+  },
+  {
+    "doc_id": "kb_004",
+    "category": "technical",
+    "title": "Login Troubleshooting",
+    "text": "Login failures are most often caused by expired sessions or browser cache. Advise clearing cache, then resetting the password if the issue persists."
+  },
+  {
+    "doc_id": "kb_005",
+    "category": "technical",
+    "title": "Bug Report Triage",
+    "text": "Bugs affecting core functionality are P1 and should be escalated immediately. Cosmetic issues are P3 and logged for the next release cycle."
+  },
+  {
+    "doc_id": "kb_006",
+    "category": "technical",
+    "title": "API Rate Limits",
+    "text": "Free tier accounts are limited to 100 requests/hour. Pro and Enterprise tiers have limits of 1,000 and unlimited respectively."
+  },
+  {
+    "doc_id": "kb_007",
+    "category": "account",
+    "title": "Email Change Verification",
+    "text": "Changing the account email requires confirmation via a link sent to the new address, valid for 24 hours."
+  },
+  {
+    "doc_id": "kb_008",
+    "category": "account",
+    "title": "Password Reset",
+    "text": "Password reset links are valid for 1 hour. Customers should be told to check spam folders if the email does not arrive within 5 minutes."
+  },
+  {
+    "doc_id": "kb_009",
+    "category": "account",
+    "title": "Subscription Cancellation",
+    "text": "Cancellations take effect at the end of the current billing period. No partial refunds are issued for the remaining period except for Enterprise."
+  },
+  {
+    "doc_id": "kb_010",
+    "category": "shipping",
+    "title": "Delayed Package Policy",
+    "text": "Packages delayed more than 5 business days past the estimated delivery date are eligible for a reshipment or refund, customer's choice."
+  },
+  {
+    "doc_id": "kb_011",
+    "category": "shipping",
+    "title": "Damaged Item Policy",
+    "text": "Damaged items require a photo and are replaced free of charge within 10 business days, no return of the damaged item required."
+  },
+  {
+    "doc_id": "kb_012",
+    "category": "shipping",
+    "title": "Address Change Window",
+    "text": "Shipping addresses can only be changed before the order enters 'processing' status, typically within 2 hours of purchase."
+  }
+]

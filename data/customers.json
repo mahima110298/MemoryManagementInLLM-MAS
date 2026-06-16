@@ -1,0 +1,167 @@
+[
+  {
+    "customer_id": "cust_001",
+    "name": "Taylor Nguyen",
+    "tier": "enterprise",
+    "plan": "Enterprise Annual",
+    "signup_date": "2024-05-20",
+    "profile_facts": {
+      "email": "taylor.nguyen@example.com",
+      "plan_renewal_date": "2025-05-20"
+    }
+  },
+  {
+    "customer_id": "cust_002",
+    "name": "Jamie Davis",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2025-01-12",
+    "profile_facts": {
+      "email": "jamie.davis@example.com",
+      "plan_renewal_date": "2026-01-12"
+    }
+  },
+  {
+    "customer_id": "cust_003",
+    "name": "Taylor Garcia",
+    "tier": "enterprise",
+    "plan": "Enterprise Annual",
+    "signup_date": "2024-08-04",
+    "profile_facts": {
+      "email": "taylor.garcia@example.com",
+      "plan_renewal_date": "2025-08-04"
+    }
+  },
+  {
+    "customer_id": "cust_004",
+    "name": "Jordan Nguyen",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2024-04-21",
+    "profile_facts": {
+      "email": "jordan.nguyen@example.com",
+      "plan_renewal_date": "2025-04-21"
+    }
+  },
+  {
+    "customer_id": "cust_005",
+    "name": "Jamie Nguyen",
+    "tier": "enterprise",
+    "plan": "Enterprise Annual",
+    "signup_date": "2024-04-11",
+    "profile_facts": {
+      "email": "jamie.nguyen@example.com",
+      "plan_renewal_date": "2025-04-11"
+    }
+  },
+  {
+    "customer_id": "cust_006",
+    "name": "Dakota Martin",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2024-08-17",
+    "profile_facts": {
+      "email": "dakota.martin@example.com",
+      "plan_renewal_date": "2025-08-17"
+    }
+  },
+  {
+    "customer_id": "cust_007",
+    "name": "Hayden Lopez",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2025-01-23",
+    "profile_facts": {
+      "email": "hayden.lopez@example.com",
+      "plan_renewal_date": "2026-01-23"
+    }
+  },
+  {
+    "customer_id": "cust_008",
+    "name": "Casey Martin",
+    "tier": "pro",
+    "plan": "Pro Monthly",
+    "signup_date": "2024-05-22",
+    "profile_facts": {
+      "email": "casey.martin@example.com",
+      "plan_renewal_date": "2025-05-22"
+    }
+  },
+  {
+    "customer_id": "cust_009",
+    "name": "Morgan Brown",
+    "tier": "pro",
+    "plan": "Pro Monthly",
+    "signup_date": "2024-02-22",
+    "profile_facts": {
+      "email": "morgan.brown@example.com",
+      "plan_renewal_date": "2025-02-21"
+    }
+  },
+  {
+    "customer_id": "cust_010",
+    "name": "Sam Moore",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2024-07-02",
+    "profile_facts": {
+      "email": "sam.moore@example.com",
+      "plan_renewal_date": "2025-07-02"
+    }
+  },
+  {
+    "customer_id": "cust_011",
+    "name": "Reese Lopez",
+    "tier": "free",
+    "plan": "Starter",
+    "signup_date": "2025-01-08",
+    "profile_facts": {
+      "email": "reese.lopez@example.com",
+      "plan_renewal_date": "2026-01-08"
+    }
+  },
+  {
+    "customer_id": "cust_012",
+    "name": "Emerson Kim",
+    "tier": "pro",
+    "plan": "Pro Monthly",
+    "signup_date": "2024-02-10",
+    "profile_facts": {
+      "email": "emerson.kim@example.com",
+      "plan_renewal_date": "2025-02-09"
+    }
+  },
+  {
+    "customer_id": "cust_013",
+    "name": "Dakota Wilson",
+    "tier": "enterprise",
+    "plan": "Enterprise Annual",
+    "signup_date": "2024-11-12",
+    "profile_facts": {
+      "email": "dakota.wilson@example.com",
+      "plan_renewal_date": "2025-11-12"
+    }
+  },
+  {
+    "customer_id": "cust_014",
+    "name": "Reese Brown",
+    "tier": "enterprise",
+    "plan": "Enterprise Annual",
+    "signup_date": "2024-02-05",
+    "profile_facts": {
+      "email": "reese.brown@example.com",
+      "plan_renewal_date": "2025-02-04"
+    }
+  },
+  {
+    "customer_id": "cust_015",
+    "name": "Jordan Davis",
+    "tier": "pro",
+    "plan": "Pro Monthly",
+    "signup_date": "2024-02-10",
+    "profile_facts": {
+      "email": "jordan.davis@example.com",
+      "plan_renewal_date": "2025-02-09"
+    }
+  }
+]
